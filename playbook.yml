@@ -1,0 +1,35 @@
+---
+- name: Deploy Web Server via Jenkins and Ansible
+  hosts: webservers
+  become: true
+
+  tasks:
+    - name: Update apt cache
+      ansible.builtin.apt:
+        update_cache: true
+        cache_valid_time: 3600
+
+    - name: Install Nginx
+      ansible.builtin.apt:
+        name: nginx
+        state: present
+
+    - name: Ensure Nginx service is started and enabled
+      ansible.builtin.service:
+        name: nginx
+        state: started
+        enabled: true
+
+    - name: Deploy custom index.html
+      ansible.builtin.copy:
+        dest: /var/www/html/index.html
+        mode: "0644"
+        content: |
+          <!DOCTYPE html>
+          <html>
+            <head><title>Jenkins + Ansible</title></head>
+            <body style="font-family: sans-serif; text-align: center; margin-top: 60px;">
+              <h1>Deployed by Jenkins + Ansible!</h1>
+              <p>Server: {{ ansible_hostname }} ({{ ansible_default_ipv4.address | default('localhost') }})</p>
+            </body>
+          </html>
