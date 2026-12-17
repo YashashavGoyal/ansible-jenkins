@@ -31,5 +31,6 @@
             <body style="font-family: sans-serif; text-align: center; margin-top: 60px;">
               <h1>Deployed by Jenkins + Ansible!</h1>
               <p>Server: {{ ansible_hostname }} ({{ ansible_default_ipv4.address | default('localhost') }})</p>
+              <p>Build by Github WebHook</p>
             </body>
           </html>
