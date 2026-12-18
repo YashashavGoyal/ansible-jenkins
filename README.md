@@ -87,3 +87,9 @@ The Jenkins Declarative Pipeline runs on the dedicated agent (`label 'agent-linu
 | Jenkins Webhook Pipeline Run | Deployed Nginx Page |
 | :---: | :---: |
 | ![Jenkins pipeline webhook run](img/09c-jenkins-pipeline-webhook-run-success.png) | ![Deployed Nginx page](img/13-browser-deployed-page.png) |
+
+---
+
+## Author
+
+**Yashashav Goyal** — [@YashashavGoyal](https://github.com/YashashavGoyal)
