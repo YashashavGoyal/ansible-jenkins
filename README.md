@@ -1,5 +1,21 @@
 # Ansible + Jenkins Integration
 
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu_24_LTS-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+
+> End-to-end CI/CD configuration management lab demonstrating automated Nginx web server provisioning and deployment across a 3-node AWS EC2 architecture using **Jenkins** (Controller + SSH Agent), **Ansible**, and **GitHub Webhooks**.
+
+### Tech Stack & Highlights
+- **CI/CD Orchestration:** Jenkins Declarative Pipeline + GitHub Webhook auto-triggers
+- **Configuration Management:** Ansible (`ansible.cfg`, `inventory.ini`, `playbook.yml`) executed via Jenkins SSH Agent
+- **Target Infrastructure:** 3 × Ubuntu 24 LTS VMs on AWS EC2 (Jenkins Controller, Ansible Control Node/Agent, Nginx Target Server)
+- **Key Files:** `playbook.yml`, `inventory.ini`, `ansible.cfg`, `img/` (step-by-step verification screenshots)
+
+---
+
 ## Integration Architecture
 
 ```mermaid
